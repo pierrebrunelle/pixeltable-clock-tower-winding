@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "clock tower winding audit trail built with Pixeltable"
+abstract: "Keep an audit trail of clock tower windings, read older versions, snapshot a clean state and revert a bad batch."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-clock-tower-winding"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-27
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "data-versioning"
+  - "clock-tower"
+  - "audit-trail"
+  - "data-recovery"
+  - "version-history"
+  - "multimodal"
+  - "ai"
